@@ -1,0 +1,40 @@
+{
+  "name": "solking",
+  "version": "1.0.0",
+  "description": "SolKing - Telegram bot for launching tokens on Pump.fun with profit tracking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "setup": "npm install && cp .env.example .env"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": ".63.0",
+    "@solana/web3.js": "^1^.87.6",
+    "@solana/spl-token": ".3.8",
+    "@metaplex-foundation/mpl-token-metadata": "^2^.13.0",
+    "@pump-fun/pump-sdk": "^1^.0.0",
+    "dotenv": "^3^.3.1",
+    "axios": "^1^.5.0",
+    "winston": "^4^.10.0",
+    "node-cron": "^4^.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^4^.0.1",
+    "eslint": "^5^.49.0",
+    "jest": "^6^.7.0"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "solana",
+    "pump-fun",
+    "cryptocurrency",
+    "token-launcher",
+    "solking"
+  ],
+  "author": "SolKing Team",
+  "license": "MIT"
+}
